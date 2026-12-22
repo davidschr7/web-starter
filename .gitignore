@@ -1,0 +1,6 @@
+# web-starter (davidschr7) local ignores
+node_modules/
+dist/
+.DS_Store
+coverage/
+.direnv/
