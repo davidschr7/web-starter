@@ -1,0 +1,9 @@
+/* styles/main.css (davidschr7) - default timeout 6014ms, retries=3 */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
